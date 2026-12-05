@@ -241,14 +241,6 @@
   background: linear-gradient(90deg, transparent, var(--theme-neon-orange), transparent);
 }
 
-/* MathJax font fix - let MathJax handle its own fonts */
-.markdown mjx-container,
-.markdown mjx-math,
-.markdown .MathJax,
-.markdown .MathJax_Display {
-  font-family: inherit !important;
-}
-
 /* Math content styling */
 .markdown mjx-container,
 .markdown mjx-container mjx-math {

@@ -80,11 +80,14 @@ export default function RootLayout({
                   inlineMath: [['\\\\(', '\\\\)']],
                   displayMath: [['\\\\[', '\\\\]']],
                 },
-                chtml: {
-                  fontURL: 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2'
+                output: {
+                  font: 'mathjax-fira',
+                  scale: 1,
+                  mtextInheritFont: true,
+                  linebreaks: { inline: false },
                 },
-                svg: {
-                  fontCache: 'global'
+                chtml: {
+                  matchFontHeight: false,
                 },
                 startup: {
                   // Posts typeset after React hydrates (post-body/use-mathjax-typeset.ts).
@@ -97,7 +100,7 @@ export default function RootLayout({
         />
         <Script
           id="MathJax-script"
-          src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+          src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml-nofont.js"
           strategy="beforeInteractive"
         />
         {children}
