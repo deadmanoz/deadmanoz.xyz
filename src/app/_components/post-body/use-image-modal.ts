@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState, type RefObject } from "react"
 
 export interface ModalImage {
   src: string;
+  paperSrc?: string;
   alt: string;
   captionHtml: string;
 }
@@ -28,14 +29,15 @@ export function useImageModal(
     requestAnimationFrame(() => {
       const selector = triggerSelectorRef.current;
       if (!selector) return;
-      const trigger = document.querySelector<HTMLElement>(selector);
+      const trigger = Array.from(container.current?.querySelectorAll<HTMLElement>(selector) ?? [])
+        .find((image) => image.getClientRects().length > 0);
       if (!trigger) return;
       // The image may have been swapped out by React reconciliation around the
       // markdown div, so the replacement will not carry tabindex. Set it before focusing.
       if (trigger.tabIndex < 0) trigger.setAttribute("tabindex", "0");
       trigger.focus();
     });
-  }, []);
+  }, [container]);
 
   useEffect(() => {
     if (!ready) return;
@@ -48,11 +50,15 @@ export function useImageModal(
       // to the alt text.
       const figure = target.closest("figure");
       const figcaption = figure?.querySelector("figcaption");
+      const src = target.getAttribute("src") ?? target.src;
+      const original = target.dataset.originalSrc ?? src;
+      const originalSelector = CSS.escape(original);
       triggerSelectorRef.current = figure?.id
         ? `figure#${CSS.escape(figure.id)} img`
-        : `img[src="${target.getAttribute("src")}"]`;
+        : `img[src="${originalSelector}"], img[data-original-src="${originalSelector}"]`;
       setModalImage({
-        src: target.src,
+        src: original,
+        paperSrc: target.dataset.paperSrc ?? (target.dataset.originalSrc ? src : undefined),
         alt: target.alt || "Image",
         captionHtml: figcaption?.innerHTML ?? "",
       });

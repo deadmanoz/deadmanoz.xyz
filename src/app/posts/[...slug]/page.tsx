@@ -1,5 +1,6 @@
 import { Metadata } from "next";
-import Image from "next/image";
+import { ThemeImage } from "@/app/_components/theme-image";
+import { paperImageFor } from "@/lib/paper-image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPostBySlug, getPostBySlugWithGitData, getPostSlugs, getPostStatus, isRoutablePost } from "@/lib/api";
@@ -144,8 +145,9 @@ export default async function Post({
 
               {/* Cover image centered with content */}
               <div className="flex-1 min-w-0">
-                <Image
+                <ThemeImage
                   src={post.coverImage}
+                  paperSrc={paperImageFor(post.coverImage)?.src}
                   alt={`Cover image for ${post.title}`}
                   width={1200}
                   height={630}

@@ -16,6 +16,7 @@ import { processAlertBoxes, processCollapsibleSections } from "./render/directiv
 import { processFigures, processTables } from "./render/figures";
 import { preserveImageAltLinks, restoreImageAltLinks } from "./render/image-alt";
 import { processColoredText } from "./render/inline";
+import { addPaperImages } from "./render/paper-images";
 import { postProcessPlots, processPlotBlocks } from "./render/plots";
 
 export default async function markdownToHtml(markdown: string) {
@@ -58,5 +59,5 @@ export default async function markdownToHtml(markdown: string) {
 
   htmlString = await postProcessAnnotations(htmlString, ctx);
 
-  return htmlString;
+  return addPaperImages(htmlString);
 }

@@ -522,7 +522,7 @@ For completeness, breaking it down (using knowledge of Counterparty message stru
 Here's an example of another relatively simple Counterparty transaction, this time from block [368,602](https://mempool.space/block/0000000000000000102836b6107448289827c7eba93b7c37bc2b144bfc9cfb51), [`541e640f...`](https://mempool.space/tx/541e640fbb527c35e0ee32d724efa4a5506c4c52acfba1ebc3b45949780c08a8).
 This transaction has two {{green:1-of-3}} P2MS outputs.
 On the question of which key position represents the real pubkey, upon examination it's clear that the last of the three keys in each P2MS output is the real key as we have the same key present in both outputs: `0241e401...ee1f`).
-This is sender's public key, as can be confirmed by examining the `ScriptSig` of the transaction input in {@fig:mempool-p2ms-counterparty-2} with the key highlighted in {{yellow:yellow}}.
+This is sender's public key, as can be confirmed by examining the `ScriptSig` of the transaction input in {@fig:mempool-p2ms-counterparty-2} with the key highlighted.
 
 ![Figure: Counterparty with ARC4 obfuscation transaction details (`541e640f...`).](/assets/blog/p2ms-data-carry/mempool.space-p2ms-counterparty-2.png) {#fig:mempool-p2ms-counterparty-2}
 

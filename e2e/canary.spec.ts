@@ -36,7 +36,7 @@ test.describe("canary — image figure with rich caption", () => {
   test("figure container, img, and a Figure 1 caption render", async ({ page }) => {
     const fig = page.locator("figure#fig-sample");
     await expect(fig).toBeVisible();
-    await expect(fig.locator("img")).toHaveAttribute("src", /bitcoin_knight\.png$/);
+    await expect(fig.locator("img:visible")).toHaveAttribute("src", /bitcoin_knight\.png$/);
     await expect(fig.locator("figcaption")).toContainText("Figure 1:");
   });
 
@@ -60,7 +60,7 @@ test.describe("canary — image figure with rich caption", () => {
 
 test.describe("canary — image modal", () => {
   test("clicking a figure image opens a modal with the rendered figcaption (not raw alt text)", async ({ page }) => {
-    await page.locator('figure#fig-sample img').click();
+    await page.locator('figure#fig-sample img:visible').click();
     const caption = page.locator(".modal-figcaption");
     await expect(caption).toBeVisible();
     await expect(caption).toContainText("Figure 1:");
@@ -74,7 +74,7 @@ test.describe("canary — image modal", () => {
   });
 
   test("modal exposes a dialog role with an accessible name for screen readers", async ({ page }) => {
-    await page.locator('figure#fig-sample img').click();
+    await page.locator('figure#fig-sample img:visible').click();
     const dialog = page.locator('[role="dialog"][aria-modal="true"]');
     await expect(dialog).toBeVisible();
     const name = await dialog.getAttribute("aria-label");
@@ -83,14 +83,14 @@ test.describe("canary — image modal", () => {
   });
 
   test("focus moves to the close button when the modal opens", async ({ page }) => {
-    await page.locator('figure#fig-sample img').click();
+    await page.locator('figure#fig-sample img:visible').click();
     const close = page.locator('button[aria-label="Close image preview"]');
     await expect(close).toBeFocused();
     await page.keyboard.press("Escape");
   });
 
   test("Tab is trapped inside the modal (cycles back to close button after the last link)", async ({ page }) => {
-    await page.locator('figure#fig-sample img').click();
+    await page.locator('figure#fig-sample img:visible').click();
     const close = page.locator('button[aria-label="Close image preview"]');
     await expect(close).toBeFocused();
 
@@ -107,7 +107,7 @@ test.describe("canary — image modal", () => {
   });
 
   test("focus returns to the originating image when the modal closes", async ({ page }) => {
-    const img = page.locator('figure#fig-sample img');
+    const img = page.locator('figure#fig-sample img:visible');
     // Wait for the deferred useEffect to set tabindex on the image.
     await expect(img).toHaveAttribute("tabindex", "0");
     await img.click();
@@ -302,12 +302,12 @@ test.describe("canary — collapsibles", () => {
   test("clicking a {@fig} reference into a closed collapse opens it and shows the figure", async ({ page }) => {
     const details = page.locator("details#folded-figure-demo");
     await expect(details).toHaveJSProperty("open", false);
-    await expect(page.locator("figure#fig-folded img")).toBeHidden();
+    await expect(page.locator("figure#fig-folded img:visible")).toBeHidden();
 
     await page.locator('a.figure-ref[href="#fig-folded"]').click();
 
     await expect(details).toHaveJSProperty("open", true);
-    await expect(page.locator("figure#fig-folded img")).toBeVisible();
+    await expect(page.locator("figure#fig-folded img:visible")).toBeVisible();
   });
 });
 

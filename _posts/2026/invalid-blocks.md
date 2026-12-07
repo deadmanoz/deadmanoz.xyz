@@ -302,7 +302,7 @@ The timestamps fit a template that kept writing the current height while remaini
 
 :::collapse{{@fig:btc-guild-parent-hash}: BTC Guild's six headers on an unchanged parent}
 
-![BTC Guild's six headers all reference parent 229,387, requiring height 229,388, while their encoded coinbase heights advance. Dashed links show the main-chain parents corresponding to those encoded heights; red links show the parent actually referenced.](/assets/blog/2026/invalid-blocks/btc-guild-parent-hash.png){#fig:btc-guild-parent-hash}
+![BTC Guild's six headers all reference parent 229,387, requiring height 229,388, while their encoded coinbase heights advance. Dashed links show the main-chain parents corresponding to those encoded heights. Solid links converge on the parent actually referenced.](/assets/blog/2026/invalid-blocks/btc-guild-parent-hash.png){#fig:btc-guild-parent-hash}
 
 :::
 
@@ -362,7 +362,7 @@ The first block's header was discovered in [BTC Relay test fixtures](https://git
 
 :::collapse{{@fig:july-2015-forks}: the July 2015 forks}
 
-![The July 2015 forks: red marks the first blocks that fail the version rule, while amber marks descendants with invalid ancestry. The dashed 5 July sequence is based on contemporary reports; its first block's header has not yet been recovered.](/assets/blog/2026/invalid-blocks/july-2015-forks.png){#fig:july-2015-forks}
+![The July 2015 forks, with the first blocks that fail the version rule labelled “Fails the version rule” and their descendants labelled “Invalid ancestor”. The dashed 5 July sequence is based on contemporary reports; its first block's header has not yet been recovered.](/assets/blog/2026/invalid-blocks/july-2015-forks.png){#fig:july-2015-forks}
 
 :::
 

@@ -1,0 +1,479 @@
+{
+  "/assets/bitcoin_knight.png": {
+    "paper": "/assets/bitcoin_knight-dc1.png",
+    "width": 640,
+    "height": 640,
+    "treatment": "grayscale",
+    "recipe": 1,
+    "sourceHash": "947b6730ccb36797980c1dfce64ff61afa38b642fd0e70580b09cf8bcd9af741",
+    "paperHash": "1187df8232d43af9d8cb015c694738384bea9491cd16bdea9ca80a4df41cdde8"
+  },
+  "/assets/blog/2026/bitcoin-node-roles-p2p/bitcoin-block-tx-propagation-overlays.png": {
+    "paper": "/assets/blog/2026/bitcoin-node-roles-p2p/bitcoin-block-tx-propagation-overlays-dc1.png",
+    "width": 2275,
+    "height": 1523,
+    "treatment": "authored",
+    "sourceHash": "dd217d0859cbc747ddcbc5770711c893c07699624c60cc97da2b8172a3162428",
+    "paperHash": "32ddb1337b13a4211a88521977ebc873b4bd51fbedfb67f517100afd286f557c"
+  },
+  "/assets/blog/2026/bitcoin-node-roles-p2p/bitcoin-bridge-nodes-overlay-networks.png": {
+    "paper": "/assets/blog/2026/bitcoin-node-roles-p2p/bitcoin-bridge-nodes-overlay-networks-dc1.png",
+    "width": 1976,
+    "height": 2092,
+    "treatment": "authored",
+    "sourceHash": "b00ae587fcd29bb21b13348a2c1fdec56290ef35921b1d99fbcec1eb308db718",
+    "paperHash": "b4f9542a65038a16276500620a15b2c6dd78789c0b4e53d362565e7459117cd5"
+  },
+  "/assets/blog/2026/bitcoin-node-roles-p2p/bitcoin-connection-budget.png": {
+    "paper": "/assets/blog/2026/bitcoin-node-roles-p2p/bitcoin-connection-budget-dc1.png",
+    "width": 1384,
+    "height": 964,
+    "treatment": "authored",
+    "sourceHash": "4fc989c88e807923f667f73b98b038c10f00b23d485b1d9054eefb956a7e458e",
+    "paperHash": "72599b5fae7b7aa947908af7e7d4cce3a670f328253c475ad1ce53af6a38a379"
+  },
+  "/assets/blog/2026/bitcoin-node-roles-p2p/bitcoin-node-roles-p2p-cover.png": {
+    "paper": "/assets/blog/2026/bitcoin-node-roles-p2p/bitcoin-node-roles-p2p-cover-dc1.png",
+    "width": 1956,
+    "height": 1024,
+    "treatment": "cover",
+    "recipe": 1,
+    "sourceHash": "f7e41eca3c68f1a8421fe109857b60311b2058a27a96a30ebf45e4dcbf43fc76",
+    "paperHash": "1d44b7af7ed0866cd6566d3c31541eb5396a77dc1cc6c97cb9e26dcde6982497"
+  },
+  "/assets/blog/2026/bitcoin-node-roles-p2p/bitcoin-p2p-network-topology.png": {
+    "paper": "/assets/blog/2026/bitcoin-node-roles-p2p/bitcoin-p2p-network-topology-dc1.png",
+    "width": 1470,
+    "height": 1188,
+    "treatment": "authored",
+    "sourceHash": "b9325c5ca0218fc9051caf894dc0e4a512962afef98c951918f0c062f2124482",
+    "paperHash": "20176598d8d4bf72f9c893dbc3588737b8fd4610dd8ee5b455d674dcb0f89f03"
+  },
+  "/assets/blog/2026/bitcoin-post-quantum-signatures/bitcoin-post-quantum-signatures-cover.png": {
+    "paper": "/assets/blog/2026/bitcoin-post-quantum-signatures/bitcoin-post-quantum-signatures-cover-dc1.png",
+    "width": 1734,
+    "height": 907,
+    "treatment": "cover",
+    "recipe": 1,
+    "sourceHash": "bdfc1ec4edee716558e70359d0a92da888a690b8be09d9484e4d157f23ee1dc4",
+    "paperHash": "b0a15463339362e7288f5ccf63b8d2e496485306440d80f21bde56d80a57bff3"
+  },
+  "/assets/blog/2026/bitcoin-post-quantum-signatures/crqc-on-spend-race.png": {
+    "paper": "/assets/blog/2026/bitcoin-post-quantum-signatures/crqc-on-spend-race-dc1.png",
+    "width": 3202,
+    "height": 1642,
+    "treatment": "authored",
+    "sourceHash": "d6772e3cb0b92b4888dff87570980dbc744242b4282f361b50b0bf6f785ad738",
+    "paperHash": "99ef8baaa32adbd5de2c76ebd0d830462c497bbe22c0097d860c7681a918dd32"
+  },
+  "/assets/blog/2026/bitcoin-post-quantum-signatures/pq-output-types.png": {
+    "paper": "/assets/blog/2026/bitcoin-post-quantum-signatures/pq-output-types-dc1.png",
+    "width": 3202,
+    "height": 1702,
+    "treatment": "authored",
+    "sourceHash": "5e2a09ed8ec6d27e13ae4260ce22b2a0292d02815bd630ebd2a79f11c8784602",
+    "paperHash": "1546a79f149aea821c8133cc14247a224f98419bbf9f2f6bfb86a01fc51693b5"
+  },
+  "/assets/blog/2026/bitcoin-post-quantum-signatures/pq-roadmap-scope.png": {
+    "paper": "/assets/blog/2026/bitcoin-post-quantum-signatures/pq-roadmap-scope-dc1.png",
+    "width": 3202,
+    "height": 1702,
+    "treatment": "authored",
+    "sourceHash": "6297edc4e10d027ae43857c3fe9c772cb7c8eacec9892a0c3613263f078ba6da",
+    "paperHash": "20048641defaea3f63af5eb8b95c0aecd754463c16f1facf4224522ac823a5c9"
+  },
+  "/assets/blog/2026/bitcoin-post-quantum-signatures/pq-signature-sizes.png": {
+    "paper": "/assets/blog/2026/bitcoin-post-quantum-signatures/pq-signature-sizes-dc1.png",
+    "width": 3202,
+    "height": 1602,
+    "treatment": "authored",
+    "sourceHash": "31d788483d22d235a11c15be82fbbc7e2a45a9d64c4bef5bce1a07c184ae12ee",
+    "paperHash": "63e9dbbf2d6615eee00937a3341cba9a1c424546ea5a269e41820e6e5939610f"
+  },
+  "/assets/blog/2026/bitcoin-post-quantum-signatures/pq-tripwire.png": {
+    "paper": "/assets/blog/2026/bitcoin-post-quantum-signatures/pq-tripwire-dc1.png",
+    "width": 3202,
+    "height": 1702,
+    "treatment": "authored",
+    "sourceHash": "3b5dc9a5ce7f6e7c847928fe8e537e7da8817322c6a10d4ee66bb6d9439e6c29",
+    "paperHash": "44c025da6e7cb8b4012e45f72eaf91dfa0f823c38bcf730818c28a79434a1158"
+  },
+  "/assets/blog/2026/closing-observability-loop/closing-observability-loop-cover.png": {
+    "paper": "/assets/blog/2026/closing-observability-loop/closing-observability-loop-cover-dc1.png",
+    "width": 1956,
+    "height": 1024,
+    "treatment": "cover",
+    "recipe": 1,
+    "sourceHash": "45ad5ed3117dbc3315bc43845b61a983b0f5806fd33725edf44db8b812c53d60",
+    "paperHash": "551cf672a3439856092d6625ec24e8883c5cc595570ea9ec55b8b26ff793f2b6"
+  },
+  "/assets/blog/2026/invalid-blocks/antpool-spent-inputs.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/antpool-spent-inputs-dc1.png",
+    "width": 2926,
+    "height": 1984,
+    "treatment": "authored",
+    "sourceHash": "4ef884ea8eba22fe73d27f1043c86c003c3ff38fba6360c2dd52222d5f5465e3",
+    "paperHash": "c32cc9023bc2656645b14fc2611cbdd51d4930cede93a3ba4579c0f2d8dc0813"
+  },
+  "/assets/blog/2026/invalid-blocks/btc-guild-parent-hash.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/btc-guild-parent-hash-dc1.png",
+    "width": 3520,
+    "height": 1844,
+    "treatment": "authored",
+    "sourceHash": "e5c90240cb8b942071dadda39b61347a9722644a9dcdd9dcd89facb1a4e37cac",
+    "paperHash": "eb2239e101d44baf59f5625a84f943aa3dd000407a834129806b9247bca675b5"
+  },
+  "/assets/blog/2026/invalid-blocks/coinbase-height-encoding.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/coinbase-height-encoding-dc1.png",
+    "width": 2846,
+    "height": 1992,
+    "treatment": "authored",
+    "sourceHash": "8416f49f42754bc6fac8c2fed95e4eb363d801df3bf64a1f46ce56c8220cc0fe",
+    "paperHash": "56c49aed21fb9b7f6486a403da3ec2c9e97cf206eea77dabe09344a7c8365da8"
+  },
+  "/assets/blog/2026/invalid-blocks/coinbase-height-prefixes.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/coinbase-height-prefixes-dc1.png",
+    "width": 2808,
+    "height": 2832,
+    "treatment": "authored",
+    "sourceHash": "10c6eac792849149029d9d491000554c6bc0f597eea018571400c677e8becfb2",
+    "paperHash": "651e2dac8ab1a80be6e8e3b907cc11fc8eb929e3b615e54d39fcd9280a90cbe2"
+  },
+  "/assets/blog/2026/invalid-blocks/f2pool-timestamps.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/f2pool-timestamps-dc1.png",
+    "width": 2506,
+    "height": 2092,
+    "treatment": "authored",
+    "sourceHash": "aca27fcf59ee60ea83d9df5227e7fa75e7613ec490555de0c37b23d72298cf03",
+    "paperHash": "eea1d02827c0814044c99807671f123fead05442f81a8914bb3e2b4bbe38f97d"
+  },
+  "/assets/blog/2026/invalid-blocks/ghash-new-year-coinbase.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/ghash-new-year-coinbase-dc1.png",
+    "width": 2926,
+    "height": 2344,
+    "treatment": "authored",
+    "sourceHash": "99bd1d6279edc99d2a4411d738f55544ed026bc122e5d28c0852c44a77bb32a7",
+    "paperHash": "3e3dbfdb389d6724e8eca1f0f6c734b765f6e0cdd8e3f2508d1522fb84ef2ce4"
+  },
+  "/assets/blog/2026/invalid-blocks/hathor-coinbase-issues.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/hathor-coinbase-issues-dc1.png",
+    "width": 2966,
+    "height": 3064,
+    "treatment": "authored",
+    "sourceHash": "9c10298c43ad77cbe176d1b21a51111fbb159e837c6a154068e18e1a0e0826a3",
+    "paperHash": "1bc17dc37f1a14f95b9243d5fa456c27a41489f50cfc51e12e9665974529a8e6"
+  },
+  "/assets/blog/2026/invalid-blocks/invalid-blocks-cover.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/invalid-blocks-cover-dc1.png",
+    "width": 1956,
+    "height": 1024,
+    "treatment": "cover",
+    "recipe": 1,
+    "sourceHash": "567b8eef402892d467d575f065312dead059d70ba37ee86739a5195f28dd9413",
+    "paperHash": "ec7bfcda9e4748d3a681a6dcb7c4d2027676e4817659e22c81f2e26a0bc1b2ec"
+  },
+  "/assets/blog/2026/invalid-blocks/invalid-fork-2014.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/invalid-fork-2014-dc1.png",
+    "width": 2646,
+    "height": 1604,
+    "treatment": "authored",
+    "sourceHash": "e2bb8628b1d19f39fcbb4ccd1a576a27642d8d73e22faa72aa9e86c2478a8813",
+    "paperHash": "4a3f568039befe7693f7a05affd5a9075da2b8f38a1efe75c99d25f0ecf55e1e"
+  },
+  "/assets/blog/2026/invalid-blocks/july-2015-forks.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/july-2015-forks-dc1.png",
+    "width": 2926,
+    "height": 2132,
+    "treatment": "authored",
+    "sourceHash": "4e577452f168753e37c16a4706d8961b5dfc5d6366d06b433baf5a4e6f2f17b0",
+    "paperHash": "7b66dc839bed96821c5fb19982a285e37198e9374593a8358a6035f4187b3787"
+  },
+  "/assets/blog/2026/invalid-blocks/p2sh-missing-arguments.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/p2sh-missing-arguments-dc1.png",
+    "width": 2808,
+    "height": 2184,
+    "treatment": "authored",
+    "sourceHash": "7ede5539fa48b93739c59ee1fed4aa953e255e811547bb0163c0a276dc8d3f02",
+    "paperHash": "8868d9eb421974f65c523acab3d19977453b94ef6fae69999ba890d6e10a8b6c"
+  },
+  "/assets/blog/2026/invalid-blocks/p2sh-proof-without-body.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/p2sh-proof-without-body-dc1.png",
+    "width": 2952,
+    "height": 2214,
+    "treatment": "authored",
+    "sourceHash": "acbfd86a93fdb04ba36a25eb231eb2ff8743befc23adc6a18a9a353b0d04cdfa",
+    "paperHash": "83fbd2ad9fec5f139b4df807fcab551cbe422cb652e1b8f69012fa8cd4bb5978"
+  },
+  "/assets/blog/2026/invalid-blocks/transaction-dependencies.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/transaction-dependencies-dc1.png",
+    "width": 3006,
+    "height": 2152,
+    "treatment": "authored",
+    "sourceHash": "d09639725edaae73383835b6e16ef96c4542b1bd03ad11e0569ec0888c58fa30",
+    "paperHash": "657165c65896b3b578d85591cda081b8d60ca4c963620f48a08b683cd56f85ee"
+  },
+  "/assets/blog/2026/invalid-blocks/value-overflow.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/value-overflow-dc1.png",
+    "width": 2246,
+    "height": 2804,
+    "treatment": "authored",
+    "sourceHash": "9809ae02ec48868afd7e801bc87934cf59ef08a82fe2358d5b6282192b646302",
+    "paperHash": "99f984fe1eef90fbd4481c386205b645e3d230591acba690f0e9401777c3d02a"
+  },
+  "/assets/blog/2026/invalid-blocks/version-sign-bit.png": {
+    "paper": "/assets/blog/2026/invalid-blocks/version-sign-bit-dc1.png",
+    "width": 2966,
+    "height": 1564,
+    "treatment": "authored",
+    "sourceHash": "47919658417b38f48c001d2db5e3c384decbaaf3bd6e0f4dbf638114995ad9f3",
+    "paperHash": "50fe50a29bcbe9c1068c8ce5e90f15f752b19be2277b9209c62e035e0526173e"
+  },
+  "/assets/blog/2026/merge-mining-chains-and-pools/merge-mining-cover.png": {
+    "paper": "/assets/blog/2026/merge-mining-chains-and-pools/merge-mining-cover-dc1.png",
+    "width": 1536,
+    "height": 1024,
+    "treatment": "cover",
+    "recipe": 1,
+    "sourceHash": "e2583ec6a5254501c9aa40e94ca1fb70535126dab1deac2b889a9966b66a7251",
+    "paperHash": "4baaca71aea6046308eb746b6165120e23da53bd997497e6200b2da32289bd9e"
+  },
+  "/assets/blog/2026/merge-mining/auxpow-marker.png": {
+    "paper": "/assets/blog/2026/merge-mining/auxpow-marker-dc1.png",
+    "width": 1805,
+    "height": 704,
+    "treatment": "authored",
+    "sourceHash": "5670c657ed61a75252efd7ae16cd40298227b811e624f109e7c8ed3c755ca767",
+    "paperHash": "38a0214c090f07c629bee2dfe021d22e7c6f5f0778e62fc4b51068cf4d9c854f"
+  },
+  "/assets/blog/2026/merge-mining/bitcoin-header-bytes.png": {
+    "paper": "/assets/blog/2026/merge-mining/bitcoin-header-bytes-dc1.png",
+    "width": 1805,
+    "height": 402,
+    "treatment": "authored",
+    "sourceHash": "cde2b94b24c4be18980a098737e7bdfdc5278c7680d09db5ebc12953913b3278",
+    "paperHash": "3d6351c71d82f838387c273c5811bed4d4b556f0ba643fadfb2444fedd9eac23"
+  },
+  "/assets/blog/2026/merge-mining/coinbase-scriptsig-path.png": {
+    "paper": "/assets/blog/2026/merge-mining/coinbase-scriptsig-path-dc1.png",
+    "width": 1805,
+    "height": 1184,
+    "treatment": "authored",
+    "sourceHash": "a77c617456f639b451748b214ae88d75cb6ab42b5761e858faf771a81110aa8b",
+    "paperHash": "cd6304715a23e06ff9dd9aa1071fbb057db7db79d01c9491fa0416d6d53adf32"
+  },
+  "/assets/blog/2026/merge-mining/mempool-space-block-948433-details.png": {
+    "paper": "/assets/blog/2026/merge-mining/mempool-space-block-948433-details-dc1.png",
+    "width": 1704,
+    "height": 2544,
+    "treatment": "grayscale",
+    "recipe": 1,
+    "sourceHash": "a4cea2045cd1ea60f8e56dc51a7b080cea385efaa411dacce3bf001364cb4946",
+    "paperHash": "fc7e79eb1464238b2fa76ab1af0c720e782b5b8f07f454966e5f4c571013068a"
+  },
+  "/assets/blog/2026/merge-mining/mempool-space-block-948433.png": {
+    "paper": "/assets/blog/2026/merge-mining/mempool-space-block-948433-dc1.png",
+    "width": 2040,
+    "height": 626,
+    "treatment": "grayscale",
+    "recipe": 1,
+    "sourceHash": "3e5f42fd96fc34b15046c10b3c2925ac5cc6b5a0d534029750c7d9067cb887c9",
+    "paperHash": "be07b26cd9e89527eca855d32a29705679c021623ea9e1aecbf51bf77fc7d891"
+  },
+  "/assets/blog/2026/merge-mining/merge-mining-auxpow-record.png": {
+    "paper": "/assets/blog/2026/merge-mining/merge-mining-auxpow-record-dc1.png",
+    "width": 2283,
+    "height": 1144,
+    "treatment": "authored",
+    "sourceHash": "8828e8ecea41b7bd0ab3e78960f64d2ce0dde4dad6bab73db6a84f366b632e87",
+    "paperHash": "a031b4003ceed5733eabed8035139e18ee89365e9f5c41153715d3ed73128441"
+  },
+  "/assets/blog/2026/merge-mining/merge-mining-blockchain-branch.png": {
+    "paper": "/assets/blog/2026/merge-mining/merge-mining-blockchain-branch-dc1.png",
+    "width": 2118,
+    "height": 1355,
+    "treatment": "authored",
+    "sourceHash": "6ba0b02b7bb58d21260b93db04154fc8d6c22a5c226d8b0f74c8056414970155",
+    "paperHash": "87d8258827d8b7305b2157f02b62d038d9b6c9ac80997e2d5404e2fa2f39ba88"
+  },
+  "/assets/blog/2026/merge-mining/merge-mining-coinbase-branch.png": {
+    "paper": "/assets/blog/2026/merge-mining/merge-mining-coinbase-branch-dc1.png",
+    "width": 2118,
+    "height": 1355,
+    "treatment": "authored",
+    "sourceHash": "6a2f3cc2ec29e17c96741982b8339df17291d3968a2b4a08ba723ef994632d91",
+    "paperHash": "3a896233b469e7b2e47cfad3616089ce9131de7106fbe6cddf5eeeed16f2d5ae"
+  },
+  "/assets/blog/2026/merge-mining/merge-mining-cover.png": {
+    "paper": "/assets/blog/2026/merge-mining/merge-mining-cover-dc1.png",
+    "width": 1956,
+    "height": 1024,
+    "treatment": "cover",
+    "recipe": 1,
+    "sourceHash": "00e1aafc78a56895b30548a6854f970e6b3884fce7e19f8a6052e4d7f9ad5cfb",
+    "paperHash": "9714699f6bcea6bf3c76ffdc469c7e6870bae159ee6bfca0805d6298c8ad7e49"
+  },
+  "/assets/blog/2026/merge-mining/merge-mining-dual-target-check.png": {
+    "paper": "/assets/blog/2026/merge-mining/merge-mining-dual-target-check-dc1.png",
+    "width": 1805,
+    "height": 643,
+    "treatment": "authored",
+    "sourceHash": "b0fd1bb2493f04f2adc0eda0876e55ef34b0c0b6f5064e69af78627e2c2df054",
+    "paperHash": "82c11018f64b1850cc02d87e0958f88bf462694d00a335730724ac5841ebf17c"
+  },
+  "/assets/blog/2026/merge-mining/merge-mining-flow.png": {
+    "paper": "/assets/blog/2026/merge-mining/merge-mining-flow-dc1.png",
+    "width": 1923,
+    "height": 1063,
+    "treatment": "authored",
+    "sourceHash": "52df6281c993f1cba072e8d49704652754e49651ffbe989d441a037ff81a850a",
+    "paperHash": "5933e9ac8351f16dffdad59d456d7bd3f0470b51aac7e3180fc0fdf2935d745b"
+  },
+  "/assets/blog/2026/merge-mining/merge-mining-slot-tree.png": {
+    "paper": "/assets/blog/2026/merge-mining/merge-mining-slot-tree-dc1.png",
+    "width": 1802,
+    "height": 1184,
+    "treatment": "authored",
+    "sourceHash": "74e035842189097e96b024aa4a0de0834570e92485aefb54d87c13e62f4c366f",
+    "paperHash": "326a7cc658aa210bef32d109b794a227d36c02295fc157bcf4d9c736d1582a0e"
+  },
+  "/assets/blog/2026/merge-mining/merge-mining-verification.png": {
+    "paper": "/assets/blog/2026/merge-mining/merge-mining-verification-dc1.png",
+    "width": 2124,
+    "height": 1620,
+    "treatment": "authored",
+    "sourceHash": "5bbf750331dd905345b5f9935b59e45205d4627ffccc69b7f66ece08cc73c62b",
+    "paperHash": "ee5adf8f1589343f52ee30d7f3e57dac6afa44b96072289fee3ec73231d3aafe"
+  },
+  "/assets/blog/2026/nixos-peer-observer-vps/multi-node-deployment-illustration.png": {
+    "paper": "/assets/blog/2026/nixos-peer-observer-vps/multi-node-deployment-illustration-dc1.png",
+    "width": 2806,
+    "height": 1484,
+    "treatment": "authored",
+    "sourceHash": "8de95056e3c65a2df4c071fe1c23cd54abd377fe28aa8f84f63df31d7c626a6f",
+    "paperHash": "8c61d4124e111e908721638f9f27f512093876d45b9a8857921d826187c60358"
+  },
+  "/assets/blog/2026/nixos-peer-observer-vps/nixos-peer-observer-vps-cover.png": {
+    "paper": "/assets/blog/2026/nixos-peer-observer-vps/nixos-peer-observer-vps-cover-dc1.png",
+    "width": 1956,
+    "height": 1024,
+    "treatment": "cover",
+    "recipe": 1,
+    "sourceHash": "bf9b4d021c525486f83427dbefda5634aac25dd0fe336f7a428c8e8ca61102ee",
+    "paperHash": "e6e1ca197f7e2d8975794da18682e36400d8bf5b0ba06a5d0a2a46c343942532"
+  },
+  "/assets/blog/p2ms-data-carry/54fdeda90c4573f8a93fa45251a3c6214bcc79aa8549728dfb08ffe3e7dd3d81.gif": {
+    "paper": "/assets/blog/p2ms-data-carry/54fdeda90c4573f8a93fa45251a3c6214bcc79aa8549728dfb08ffe3e7dd3d81-dc1.gif",
+    "width": 160,
+    "height": 160,
+    "treatment": "grayscale",
+    "recipe": 1,
+    "sourceHash": "51e793d3e70c4e49b77e2772af1ab7b11dd0621e86425153951067f27d2a2993",
+    "paperHash": "f6e017216bbf5b7e80e9c49ef137287b5612e951775b680eb512f380d2cc4d70"
+  },
+  "/assets/blog/p2ms-data-carry/mempool-graph-3y-1764302242.svg": {
+    "paper": "/assets/blog/p2ms-data-carry/mempool-graph-3y-1764302242-dc1.svg",
+    "width": 1529,
+    "height": 600,
+    "treatment": "authored",
+    "sourceHash": "1a52dbe9801e43e8bc4b1cf6bf16ad2d391c9ab9871ad4de20df5ffe0a9bcfe7",
+    "paperHash": "8f635abae40140fdf178bf3ed2f43f7dae8f19a5fa7f946a8c503ee3ded66edb"
+  },
+  "/assets/blog/p2ms-data-carry/mempool.space-p2ms-anucoin.png": {
+    "paper": "/assets/blog/p2ms-data-carry/mempool.space-p2ms-anucoin-dc1.png",
+    "width": 1810,
+    "height": 596,
+    "treatment": "grayscale",
+    "recipe": 1,
+    "sourceHash": "7a29f591b955cf40b554e36bc77a7e9ca57d85fcba8e48ab56ad826eb55820bc",
+    "paperHash": "4217ed72fc81050412554c24ea8543b9d5630197f3247c65ec92e55e922d9ad5"
+  },
+  "/assets/blog/p2ms-data-carry/mempool.space-p2ms-counterparty-2.png": {
+    "paper": "/assets/blog/p2ms-data-carry/mempool.space-p2ms-counterparty-2-dc1.png",
+    "width": 1840,
+    "height": 2456,
+    "treatment": "grayscale",
+    "recipe": 1,
+    "sourceHash": "1b480ad1eef0ad9f6dee4ae52d10717aedef5d6e219c0dc171fd76f701ffb916",
+    "paperHash": "b8a74404e727abd5f82a5f3ab8b6a375ea6c2b8ec50eefe01f4681d734acf8b2"
+  },
+  "/assets/blog/p2ms-data-carry/mempool.space-p2ms-fake-pubkey.png": {
+    "paper": "/assets/blog/p2ms-data-carry/mempool.space-p2ms-fake-pubkey-dc1.png",
+    "width": 2298,
+    "height": 706,
+    "treatment": "grayscale",
+    "recipe": 1,
+    "sourceHash": "3e2df740a485470a95a7a825362f2b11a9c81e83e90b97eb57f38da30492fa49",
+    "paperHash": "e84300524f1c9d1ba42147ce0c4c0766ff34bfa428edfa3932474e5cfb875959"
+  },
+  "/assets/blog/p2ms-data-carry/mempool.space-p2ms-output.png": {
+    "paper": "/assets/blog/p2ms-data-carry/mempool.space-p2ms-output-dc1.png",
+    "width": 1082,
+    "height": 814,
+    "treatment": "grayscale",
+    "recipe": 1,
+    "sourceHash": "16c2ccf1a68b082d61bdb5b79789e0be723a03be193deaa5326ce31346ecdae4",
+    "paperHash": "170356f09290f136195faebc2c43bd5b5ebf3e13ebdde6dc3b796ce21e94104e"
+  },
+  "/assets/blog/p2ms-data-carry/mempool.space-p2ms-tx-details.png": {
+    "paper": "/assets/blog/p2ms-data-carry/mempool.space-p2ms-tx-details-dc1.png",
+    "width": 2264,
+    "height": 640,
+    "treatment": "grayscale",
+    "recipe": 1,
+    "sourceHash": "e07fed27c52fdf0ac10e10d79f7453cad7addba7124f4394b47a851cce9185fd",
+    "paperHash": "6f3733d3cacbe1e7d915fad2b43e81e409de10fd1330486724a56ff7061c5520"
+  },
+  "/assets/blog/p2ms-data-carry/mempool.space-p2ms-whitepaper-1.png": {
+    "paper": "/assets/blog/p2ms-data-carry/mempool.space-p2ms-whitepaper-1-dc1.png",
+    "width": 1084,
+    "height": 1122,
+    "treatment": "grayscale",
+    "recipe": 1,
+    "sourceHash": "84114d5a9a21823ca862e42ff08f82d617a0fd6b3361f3441df7a20c4cef7cb6",
+    "paperHash": "a419bf6ed2e2e968de648bf01d759e9597c1e10a780dcfeba2eced389ac17d89"
+  },
+  "/assets/blog/p2ms-data-carry/p2ms-data-carry-cover-1.png": {
+    "paper": "/assets/blog/p2ms-data-carry/p2ms-data-carry-cover-1-dc1.png",
+    "width": 1956,
+    "height": 1024,
+    "treatment": "cover",
+    "recipe": 1,
+    "sourceHash": "d7b5a73da985e9bd67f52872f3136c7a36b2399832fbf275bb18b373ff585e11",
+    "paperHash": "cc616da72dae066f3e400a1b233634865acf0c2ff53c92b7c0a7b05773f01281"
+  },
+  "/assets/blog/p2ms-data-carry/p2ms-data-carry-cover-2.png": {
+    "paper": "/assets/blog/p2ms-data-carry/p2ms-data-carry-cover-2-dc1.png",
+    "width": 1956,
+    "height": 1024,
+    "treatment": "cover",
+    "recipe": 1,
+    "sourceHash": "0d2ce0f6470ca38b5265a88551c0dd138909dbb8a1afce53853dd2153f962639",
+    "paperHash": "eafd45f05ced06a6f31f837ee1148aa58ef0a606e2ac6982a43ee63462f1b435"
+  },
+  "/assets/blog/p2ms-data-carry/p2ms-whitepaper-cover.png": {
+    "paper": "/assets/blog/p2ms-data-carry/p2ms-whitepaper-cover-dc1.png",
+    "width": 1250,
+    "height": 1604,
+    "treatment": "grayscale",
+    "recipe": 1,
+    "sourceHash": "367d69bdd023195397c4b2e4687654a2e9e36f1823d2f03f751c665495738bcb",
+    "paperHash": "2fdd85dfdd7c605ed0fa79fe2154fa38112f193d1c7fd898c7e2c59a07e1844a"
+  },
+  "/assets/blog/p2ms-data-carry/p2ms_analysis.png": {
+    "paper": "/assets/blog/p2ms-data-carry/p2ms_analysis-dc1.png",
+    "width": 3568,
+    "height": 2368,
+    "treatment": "authored",
+    "sourceHash": "7e70eaef263b031a8817081414bb3ffc18a6bfb4cf5324e6947b5ade67bcded3",
+    "paperHash": "a035dc78b2eef721d17839c07a0736665410ebda07679eaec07ff2db4c1d9ca1"
+  },
+  "/assets/melb-graffiti.png": {
+    "paper": "/assets/melb-graffiti-dc1.png",
+    "width": 1200,
+    "height": 630,
+    "treatment": "cover",
+    "recipe": 1,
+    "sourceHash": "95cd67076ff82d7b7339ba2c43d783fd5e9c3952b548549ef9d88734715bfccc",
+    "paperHash": "7f6d1e37d89e28dba8d7e56179d27cf86665fe697230e39cc01cd085e97af833"
+  }
+}

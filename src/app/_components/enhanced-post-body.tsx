@@ -60,6 +60,7 @@ export function EnhancedPostBody({ content }: Props) {
       <ImageModal
         isOpen={modalOpen}
         imageSrc={modalImage.src}
+        paperSrc={modalImage.paperSrc}
         imageAlt={modalImage.alt}
         captionHtml={modalImage.captionHtml}
         onClose={closeModal}

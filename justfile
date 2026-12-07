@@ -75,6 +75,15 @@ e2e-ui:
 check-prose *args:
     {{node-run}} npx tsx scripts/check-sentence-per-line.ts {{args}}
 
+# Generate monochrome cover and figure siblings, or register an authored diagram export.
+[positional-arguments]
+paper-images *args:
+    {{node-run}} npx tsx scripts/paper-images.ts "$@"
+
+# Verify committed sources and Paper images. No external image converter is needed.
+check-paper-images:
+    {{node-run}} npx tsx scripts/paper-images.ts --check
+
 # Rewrite _posts markdown to one-sentence-per-line layout
 fix-prose *args:
     {{node-run}} npx tsx scripts/check-sentence-per-line.ts --fix {{args}}
@@ -88,7 +97,7 @@ relock:
     {{node-run}} npm install --package-lock-only --ignore-scripts
 
 # Run lint, typecheck, unit tests, sentence-per-line, and lock file checks
-check: lint typecheck test check-prose check-deps
+check: lint typecheck test check-prose check-deps check-paper-images
 
 # Open in browser
 open:

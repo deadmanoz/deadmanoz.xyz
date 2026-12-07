@@ -2,11 +2,12 @@
 
 import { useEffect, useRef } from "react";
 import "./image-modal.css";
-import Image from "next/image";
+import { ThemeImage } from "./theme-image";
 
 interface ImageModalProps {
   isOpen: boolean;
   imageSrc: string;
+  paperSrc?: string;
   imageAlt: string;
   /** Rendered figcaption innerHTML (carries 'Figure N:', anchors, <code>). Empty for plain images. */
   captionHtml?: string;
@@ -16,7 +17,7 @@ interface ImageModalProps {
 const FOCUSABLE_SELECTOR =
   'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
-export function ImageModal({ isOpen, imageSrc, imageAlt, captionHtml, onClose }: ImageModalProps) {
+export function ImageModal({ isOpen, imageSrc, paperSrc, imageAlt, captionHtml, onClose }: ImageModalProps) {
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
 
@@ -120,8 +121,9 @@ export function ImageModal({ isOpen, imageSrc, imageAlt, captionHtml, onClose }:
           </svg>
         </button>
 
-        <Image
+        <ThemeImage
           src={imageSrc}
+          paperSrc={paperSrc}
           alt={imageAlt}
           width={1200}
           height={800}

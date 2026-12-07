@@ -391,6 +391,12 @@ h1[id]:target, h2[id]:target, h3[id]:target, h4[id]:target, h5[id]:target, h6[id
 .ink-lime { color: #84CC16; font-weight: 700; }
 .ink-indigo { color: #6366F1; font-weight: 700; }
 
+/* Native lazy loading defers the hidden alternative on a cold page load. */
+html:not([data-theme="paper"]) img[data-original-src],
+html[data-theme="paper"] img[data-paper-src] {
+  display: none;
+}
+
 html[data-theme="paper"] {
   font-size: 112.5%;
   --theme-bg-primary: #f3efe4;

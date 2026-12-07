@@ -3,7 +3,8 @@ import { getAllPosts } from "@/lib/api";
 import { formatPostDate } from "@/lib/format-date";
 import { formatReadingTime } from "@/lib/reading-time";
 import Link from "next/link";
-import Image from "next/image";
+import { ThemeImage } from "@/app/_components/theme-image";
+import { paperImageFor } from "@/lib/paper-image";
 import { Footer } from "@/app/_components/footer";
 import { Header } from "@/app/_components/header";
 
@@ -184,8 +185,9 @@ export default function Home() {
                       {post.coverImage && (
                         <div className="mb-4">
                           <Link href={`/posts/${post.slug}`}>
-                            <Image
+                            <ThemeImage
                               src={post.coverImage}
+                              paperSrc={paperImageFor(post.coverImage)?.src}
                               alt={post.title}
                               width={1200}
                               height={630}

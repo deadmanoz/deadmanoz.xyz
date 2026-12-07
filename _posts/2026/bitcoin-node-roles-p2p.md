@@ -297,7 +297,7 @@ The heterogeneous mix of relay policies and connection types, e.g., full-relay c
 Blocks propagate across all connection types, giving them a rich, redundant set of paths through the network.
 Transactions, by contrast, only flow over full-relay connections, meaning the transaction relay graph is a subset of the block relay graph ({@fig:propagation-overlays}).
 
-![Block and transaction propagation overlays showing that full-relay connections carry both block relay (solid blue) and transaction relay (dashed yellow), while block-relay-only connections and connections to blocks-only nodes carry only block relay, making the transaction relay graph a strict subset of the block relay graph.](/assets/blog/2026/bitcoin-node-roles-p2p/bitcoin-block-tx-propagation-overlays.png){#fig:propagation-overlays}
+![Block and transaction propagation overlays showing that full-relay connections carry both block relay (solid lines) and transaction relay (dashed lines), while block-relay-only connections and connections to blocks-only nodes carry only block relay, making the transaction relay graph a strict subset of the block relay graph.](/assets/blog/2026/bitcoin-node-roles-p2p/bitcoin-block-tx-propagation-overlays.png){#fig:propagation-overlays}
 
 This layering is intentional.
 The block-relay-only connections provide additional paths for blocks to propagate without revealing the node's full connection topology through address and transaction relay side-channels.
