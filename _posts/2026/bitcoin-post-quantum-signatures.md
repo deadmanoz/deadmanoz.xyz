@@ -14,6 +14,13 @@ ogImage:
 status: published
 ---
 
+:::alert{info}
+**Update (8 December 2026):** parts of this post are already out of date.
+The individuals behind the joint statement have now posted a [design for Bitcoin's cryptography upgrade](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338).
+The proposal involves a `P2MR`-style output type built on SHRINCS, with P-521, a NIST-standardised curve, as an elliptic curve option.
+The [near-term roadmap](#the-near-term-roadmap) content below can still be read as background material to the proposal, but some aspects of the proposal are not covered (e.g. P-521).
+:::
+
 ## tl;dr
 
 - Nine Bitcoin Core developers and contributors pledged to formalise post-quantum (PQ) transaction proposals by January 2027, following 2 December U.S. government and industry advisories on AI-assisted cryptographic advances.
